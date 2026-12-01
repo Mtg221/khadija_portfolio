@@ -1,0 +1,369 @@
+{
+  "profile": {
+    "name": "Khadija Marie Dione",
+    "monogram": "KMD",
+    "title": {
+      "fr": "Étudiante en 2e année de MIAGE · Informatique & Gestion · Data Analysis · Finance · Business Intelligence",
+      "en": "2nd-Year MIAGE Student · IT & Management · Data Analysis · Finance · Business Intelligence"
+    },
+    "availability": {
+      "fr": "À l'écoute d'opportunités — Stage, Alternance & Missions",
+      "en": "Open to Opportunities — Internship, Apprenticeship & Projects"
+    },
+    "pitch": {
+      "fr": "Je suis Khadija, étudiante en deuxième année de MIAGE, une formation qui combine informatique, gestion et finance. Je possède des compétences en programmation, analyse financière, gestion de projet et modélisation des processus. Ce qui me démarque, c'est ma capacité à faire le lien entre les enjeux technologiques et les enjeux économiques, avec un intérêt particulier pour l'analyse et la résolution de problèmes.",
+      "en": "I am Khadija, a second-year MIAGE student combining computer science, management, and finance. I bring skills in programming, financial analysis, project management, and process modeling. What sets me apart is my ability to bridge technological and economic challenges, with a strong focus on analytical thinking and problem-solving."
+    },
+    "about": [
+      {
+        "fr": "Actuellement en Licence Professionnelle MIAGE au CESAG (Dakar) après une Licence 1 MIASS à l'Université Amadou Mahtar Mbow (UAM), je développe des compétences solides en informatique, gestion, finance, économie et analyse quantitative.",
+        "en": "Currently pursuing a Professional Bachelor's Degree in MIAGE at CESAG (Dakar) after completing Year 1 in MIASS at Amadou Mahtar Mbow University (UAM), I am building strong skills across computer science, management, finance, economics, and quantitative analysis."
+      },
+      {
+        "fr": "Curieuse, créative et engagée, je m'intéresse particulièrement aux domaines de la finance et des technologies numériques. Je souhaite approfondir mes connaissances et mettre en pratique mes acquis au sein d'une première expérience professionnelle stimulante.",
+        "en": "Curious, creative, and committed, I am particularly passionate about finance and digital technologies. I aim to deepen my expertise and apply my skills in a meaningful first professional experience."
+      }
+    ],
+    "traits": [
+      { "fr": "Curieuse", "en": "Curious" },
+      { "fr": "Créative", "en": "Creative" },
+      { "fr": "Engagée", "en": "Committed" }
+    ],
+    "location": "Dakar, Sénégal",
+    "email": "hadija.marie.d@gmail.com",
+    "phone": "+221 77 144 13 28",
+    "whatsapp": "221771441328",
+    "linkedin": "https://www.linkedin.com/in/khadija-marie-th%C3%A9r%C3%A8se-dione-92383a452",
+    "github": "",
+    "cvUrl": "/cv/CV_Khadija_Marie_Dione_FR.pdf",
+    "cvUrlEn": "/cv/CV_Khadija_Marie_Dione_EN.pdf",
+    "photoUrl": "",
+    "seoKeywords": "Junior Business Analyst, MIAGE, Finance & IT, Data Analysis, Business Intelligence, CESAG, Dakar"
+  },
+  "projects": [
+    {
+      "id": "proj-1",
+      "slug": "gestion-comptes-bancaires-python",
+      "title": {
+        "fr": "Application de gestion de comptes bancaires",
+        "en": "Bank Account Management Application"
+      },
+      "category": "dev",
+      "period": "06/2025 – 07/2025",
+      "summary": {
+        "fr": "Développement d'un programme complet en Python permettant la création, le suivi et la gestion sécurisée de comptes bancaires et d'opérations courantes.",
+        "en": "Development of a Python application enabling account creation, balance tracking, and structured management of everyday banking transactions."
+      },
+      "context": {
+        "fr": "Conçu dans une optique de mise en pratique conjointe de la logique algorithmique et des règles métier bancaires, ce projet vise à automatiser les opérations essentielles (dépôts, retraits, virements, historique et contrôle des soldes) avec une architecture modulaire et claire.",
+        "en": "Designed to combine algorithmic logic with core banking business rules, this project automates essential account operations (deposits, withdrawals, transfers, transaction history, and balance validation) through a clean, modular architecture."
+      },
+      "role": {
+        "fr": "Conception fonctionnelle, modélisation des données et développement intégral en Python.",
+        "en": "Functional design, data modeling, and end-to-end Python development."
+      },
+      "tools": ["Python", "Programmation Orientée Objet", "Algorithmique", "Structures de données"],
+      "highlights": [
+        {
+          "fr": "Gestion des dépôts, retraits, virements et contrôles de découvert",
+          "en": "Support for deposits, withdrawals, transfers, and overdraft checks"
+        },
+        {
+          "fr": "Traçabilité complète des opérations et génération de relevés",
+          "en": "Full transaction traceability and account statement generation"
+        },
+        {
+          "fr": "Architecture modulaire facilitant la maintenance et l'ajout de règles métier",
+          "en": "Modular structure designed for maintainability and future business rules"
+        }
+      ],
+      "coverImage": "",
+      "galleryImages": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "pdfUrl": "",
+      "featured": true
+    },
+    {
+      "id": "proj-2",
+      "slug": "rapport-socapalm-safacam",
+      "title": {
+        "fr": "Rapport Comptable — SOCAPALM vs SAFACAM",
+        "en": "Accounting Report — SOCAPALM vs SAFACAM"
+      },
+      "category": "finance",
+      "period": "07/2025",
+      "summary": {
+        "fr": "Réalisation d'un rapport académique comparatif sur les états financiers de SOCAPALM et SAFACAM dans le cadre du cours de Comptabilité 2.",
+        "en": "Comparative academic report examining the financial statements of SOCAPALM and SAFACAM as part of the Financial Accounting II curriculum."
+      },
+      "context": {
+        "fr": "L'objectif de cette étude était d'analyser la santé financière, la structure bilancielle et la rentabilité de deux acteurs majeurs du secteur agro-industriel (SOCAPALM et SAFACAM) afin de formuler un diagnostic rigoureux et synthétique.",
+        "en": "This study analyzed the financial health, balance sheet structure, and profitability of two major agro-industrial companies (SOCAPALM and SAFACAM) to deliver a structured comparative diagnosis."
+      },
+      "role": {
+        "fr": "Collecte des états financiers, calcul des ratios clés, analyse comparative et rédaction du rapport de synthèse.",
+        "en": "Financial statement review, key ratio computation, comparative analysis, and executive report writing."
+      },
+      "tools": ["Comptabilité Générale", "Analyse Financière", "Analyse de la rentabilité", "États financiers"],
+      "highlights": [
+        {
+          "fr": "Étude approfondie des bilans, comptes de résultat et équilibres financiers",
+          "en": "In-depth review of balance sheets, income statements, and financial stability"
+        },
+        {
+          "fr": "Comparaison des indicateurs de performance et de solvabilité",
+          "en": "Benchmarking of performance, liquidity, and solvency indicators"
+        },
+        {
+          "fr": "Restitution claire orientée prise de décision",
+          "en": "Clear executive reporting tailored for decision-making"
+        }
+      ],
+      "coverImage": "",
+      "galleryImages": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "pdfUrl": "",
+      "featured": true
+    },
+    {
+      "id": "proj-3",
+      "slug": "planification-graduation-miage-cesag",
+      "title": {
+        "fr": "Étude de cas en gestion de projet — Graduation Licence MIAGE (CESAG)",
+        "en": "Case Study in Project Management — CESAG MIAGE Graduation Ceremony"
+      },
+      "category": "management",
+      "period": "07/2025",
+      "summary": {
+        "fr": "Conception et planification théorique d'une cérémonie officielle de graduation pour la promotion Licence MIAGE du CESAG.",
+        "en": "End-to-end design and theoretical planning of an official graduation ceremony for the CESAG MIAGE Bachelor's class."
+      },
+      "context": {
+        "fr": "Réalisée dans le cadre du cours de Fondamentaux de Gestion de Projet, cette étude de cas couvre l'ensemble du cycle de vie d'un projet institutionnel d'envergure : cadrage, découpage des tâches (WBS), budget prévisionnel, planning, gestion des risques et plan de communication.",
+        "en": "Conducted within the Fundamentals of Project Management course, this case study covers the full lifecycle of an institutional event: scope definition, Work Breakdown Structure (WBS), budget planning, scheduling, risk management, and stakeholder communication."
+      },
+      "role": {
+        "fr": "Structuration du cahier des charges, planification des jalons, matrices de responsabilités et estimation budgétaire.",
+        "en": "Scope structuring, milestone scheduling, responsibility matrices, and budget estimation."
+      },
+      "tools": ["Gestion de Projet", "Organisation & Planification", "Gestion Budgétaire", "Gestion des Risques"],
+      "highlights": [
+        {
+          "fr": "Définition du périmètre, des livrables et des parties prenantes clés",
+          "en": "Definition of project scope, deliverables, and key stakeholders"
+        },
+        {
+          "fr": "Élaboration du calendrier directeur et allocation des ressources",
+          "en": "Master schedule design and resource allocation"
+        },
+        {
+          "fr": "Identification proactive des risques logistiques et plans de mitigation",
+          "en": "Proactive identification of logistical risks and mitigation plans"
+        }
+      ],
+      "coverImage": "",
+      "galleryImages": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "pdfUrl": "",
+      "featured": true
+    },
+    {
+      "id": "proj-4",
+      "slug": "reinsertion-sociale-enfants-rue-senegal",
+      "title": {
+        "fr": "Prise en charge et réinsertion sociale des enfants de la rue du Sénégal (PCRERS)",
+        "en": "Care and Social Reintegration of Street Children in Senegal (PCRERS)"
+      },
+      "category": "social",
+      "period": "01/2025",
+      "summary": {
+        "fr": "Élaboration d'un projet structuré dédié à l'accompagnement, la protection et la réinsertion socio-éducative des enfants en situation de rue au Sénégal.",
+        "en": "Design of a structured social impact initiative focused on the protection, education, and long-term reintegration of street children in Senegal."
+      },
+      "context": {
+        "fr": "Face aux défis sociaux liés à la vulnérabilité des enfants de la rue, le projet PCRERS propose une approche globale combinant diagnostic terrain, partenaires institutionnels, parcours de réinsertion éducative et suivi d'impact durable.",
+        "en": "Addressing the critical social challenges faced by vulnerable street children, the PCRERS initiative proposes a comprehensive framework combining field assessment, institutional partnerships, educational reintegration pathways, and sustainable impact tracking."
+      },
+      "role": {
+        "fr": "Analyse des besoins, conception du modèle d'intervention, structuration du plan d'action et des indicateurs d'impact.",
+        "en": "Needs assessment, intervention model design, action plan structuring, and impact KPIs."
+      },
+      "tools": ["Gestion de Projet Social", "Analyse d'Impact", "Planification Stratégique", "Synthèse"],
+      "highlights": [
+        {
+          "fr": "Diagnostic structuré des enjeux sociaux et des acteurs mobilisables",
+          "en": "Structured assessment of social challenges and key ecosystem partners"
+        },
+        {
+          "fr": "Feuille de route réaliste articulée autour de l'accueil, la formation et la réinsertion",
+          "en": "Actionable roadmap covering shelter, education, and family/social reintegration"
+        },
+        {
+          "fr": "Définition d'indicateurs de suivi pour mesurer l'impact à moyen terme",
+          "en": "Monitoring indicators designed to measure medium-term social impact"
+        }
+      ],
+      "coverImage": "",
+      "galleryImages": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "pdfUrl": "",
+      "featured": false
+    },
+    {
+      "id": "proj-5",
+      "slug": "portfolio-personnel-html-css",
+      "title": {
+        "fr": "Portfolio personnel — Intégration Web HTML & CSS",
+        "en": "Personal Portfolio — HTML & CSS Web Integration"
+      },
+      "category": "dev",
+      "period": "06/2025",
+      "summary": {
+        "fr": "Conception et intégration from scratch d'un premier portfolio personnel en HTML5 et CSS3, axé sur la clarté éditoriale et la mise en page responsive.",
+        "en": "From-scratch design and integration of an initial personal portfolio built with semantic HTML5 and CSS3, focused on editorial clarity and responsive layout."
+      },
+      "context": {
+        "fr": "Premier projet web visant à maîtriser les fondamentaux du front-end : sémantique HTML, mise en page Flexbox/Grid, hiérarchie typographique et adaptation aux écrans mobiles sans framework externe.",
+        "en": "Foundational web project built to master core front-end craft: semantic HTML, Flexbox/Grid layouts, typographic hierarchy, and responsive design without external frameworks."
+      },
+      "role": {
+        "fr": "Maquettage, structuration HTML sémantique et stylisation CSS responsive.",
+        "en": "Layout design, semantic HTML architecture, and responsive CSS styling."
+      },
+      "tools": ["HTML5", "CSS3", "JavaScript", "Design Web Responsive"],
+      "highlights": [
+        {
+          "fr": "Code HTML5 sémantique propre et structuré",
+          "en": "Clean, well-structured semantic HTML5 markup"
+        },
+        {
+          "fr": "Mise en page adaptative ordinateur et mobile",
+          "en": "Responsive layout across desktop and mobile viewports"
+        },
+        {
+          "fr": "Première exploration de mon identité visuelle en ligne",
+          "en": "First exploration of my personal visual identity online"
+        }
+      ],
+      "coverImage": "",
+      "galleryImages": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "pdfUrl": "",
+      "featured": false
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-prog",
+      "title": {
+        "fr": "Programmation & Développement Web",
+        "en": "Programming & Web Development"
+      },
+      "items": [
+        "Python, Langage C & JavaScript",
+        "Programmation orientée objet (POO)",
+        "Algorithmique & Structures de données",
+        "HTML5 & CSS3 (Front-end)",
+        "Développement Back-end (notions)",
+        "Structuration & design de pages web"
+      ]
+    },
+    {
+      "id": "skill-math",
+      "title": {
+        "fr": "Mathématiques, Data & Analyse",
+        "en": "Mathematics, Data & Quantitative Analysis"
+      },
+      "items": [
+        "Analyse quantitative & Analyse de données",
+        "Statistiques & Probabilités",
+        "Recherche opérationnelle & Optimisation",
+        "Modélisation mathématique",
+        "Raisonnement logique & Résolution de problèmes",
+        "Business Intelligence (BI)"
+      ]
+    },
+    {
+      "id": "skill-finance",
+      "title": {
+        "fr": "Finance, Comptabilité & Gestion",
+        "en": "Finance, Accounting & Management"
+      },
+      "items": [
+        "Analyse financière & États financiers",
+        "Comptabilité générale & analytique",
+        "Analyse des coûts & Seuil de rentabilité",
+        "Gestion budgétaire & Analyse de performance",
+        "Gestion de projet & Management des organisations",
+        "Modélisation SI (MERISE) & Économie (Micro / Macro)"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-1",
+      "type": "education",
+      "period": "10/2025 – Aujourd'hui",
+      "title": {
+        "fr": "Licence Professionnelle en MIAGE",
+        "en": "Professional Bachelor's Degree in MIAGE"
+      },
+      "organization": "CESAG — Centre Africain d'Études Supérieures en Gestion",
+      "location": "Dakar, Sénégal",
+      "description": {
+        "fr": "Méthodes Informatiques Appliquées à la Gestion des Entreprises : double spécialisation en informatique, analyse financière, comptabilité, gestion de projet et modélisation des systèmes d'information (MERISE).",
+        "en": "Applied Computer Science Methods for Business Management: dual track combining software development, financial analysis, accounting, project management, and information systems modeling (MERISE)."
+      }
+    },
+    {
+      "id": "tl-2",
+      "type": "education",
+      "period": "01/2025 – 12/2025",
+      "title": {
+        "fr": "Licence 1 MIASS",
+        "en": "Year 1 Bachelor's Degree in MIASS"
+      },
+      "organization": "Université Amadou Mahtar Mbow (UAM)",
+      "location": "Diamniadio, Sénégal",
+      "description": {
+        "fr": "Mathématiques, Informatique et Applications aux Sciences Sociales : socle solide en raisonnement mathématique, statistiques, probabilités, algorithmique, programmation et économie.",
+        "en": "Mathematics, Computer Science and Applications to Social Sciences: strong foundation in mathematical reasoning, statistics, probability, algorithms, programming, and economics."
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": {
+        "fr": "Langues maîtrisées — Français, Wolof & Anglais",
+        "en": "Languages — French, Wolof & English"
+      },
+      "issuer": "Communication professionnelle",
+      "date": "Actuel",
+      "credentialUrl": "",
+      "description": {
+        "fr": "Français (Natif / Bilingue) · Wolof (Natif / Bilingue) · Anglais (Conversationnel).",
+        "en": "French (Native / Bilingual) · Wolof (Native / Bilingual) · English (Conversational)."
+      }
+    },
+    {
+      "id": "cert-2",
+      "title": {
+        "fr": "Double culture IT & Finance — Parcours MIAGE",
+        "en": "Dual IT & Finance Track — MIAGE Program"
+      },
+      "issuer": "CESAG · Dakar",
+      "date": "2025 – En cours",
+      "credentialUrl": "",
+      "description": {
+        "fr": "Formation orientée Business Analysis, systèmes d'information, modélisation MERISE et analyse comptable et financière.",
+        "en": "Specialized curriculum bridging Business Analysis, information systems, MERISE modeling, and financial accounting."
+      }
+    }
+  ]
+}
