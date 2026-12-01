@@ -30,4 +30,6 @@ next-env.d.ts
 # brief documents & raw cv folder (CVs are served from public/cv/)
 *.docx
 Mes_CV/
+files/
 
+.vercel
